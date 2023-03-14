@@ -13,3 +13,4 @@
 
 * Data labeling is the most important part of the model that learns from humans. Learns the difference between diseased and disease-free as a result of the findings of specialist radiologists. In binary classification, the model learns the necessary real-world information before training itself, thanks to this labeling.
 
+
