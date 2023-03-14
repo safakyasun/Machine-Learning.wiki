@@ -1,4 +1,4 @@
-## PIL Library
+## Use of PIL library in data preprocessing
 
 * In medical image analysis, images must first be preprocessed. This process is very important in terms of the accuracy of the results to be obtained from the analysis. Noise removal, thresholding, blurring, resizing and histogram equalization are the basic image preprocessing methods.
 
